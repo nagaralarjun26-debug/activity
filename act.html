@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Layout Activity</title>
+  <style>
+    .container {
+      height: 1000px;
+      width: 1200px;
+      background-color: yellow;
+      margin: 20px auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      height: 200px;
+     background-color: purple;
+      margin: 10px;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      margin: 10px;
+      gap: 10px;
+    }
+
+    .left {
+      flex: 1;
+      background-color: green;
+    }
+
+    .middle {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .middle-top,
+    .middle-bottom {
+      flex: 1;
+      background-color: blue;
+    }
+      .right{flex: 1;
+      background-color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header"></div>
+    <div class="content">
+      <div class="left"></div>
+      <div class="middle">
+        <div class="middle-top"></div>
+        <div class="middle-bottom"></div>
+      </div>
+      <div class="right"></div>
+    </div>
+  </div>
+</body>
+</html>
